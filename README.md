@@ -1,1 +1,0 @@
-# Shok-ADYU67
